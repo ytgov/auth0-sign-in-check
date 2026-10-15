@@ -13,7 +13,7 @@
 		"node-addon-api": "^8.7.0",
 		"node-gyp": "^12.3.0",
 		"typescript": "^6.0.3",
-		"vitest": "^4.1.5",
+		"vitest": "^4.1.11",
 		"wrangler": "^4.88.0"
 	},
 	"dependencies": {
